@@ -34,8 +34,9 @@ The repository is organized by subject and assignment number for easy navigation
 - Familiarity with control systems concepts (recommended)
 
 
-## 🤝 Contributors
+## Contributors
 
 - [Guilherme Mendes](https://www.linkedin.com/in/guilherme-mendes-a416b7206/)
 - [Gonçalo Duarte](https://www.linkedin.com/in/gon%C3%A7alo-duarte-718564293/)
+
 - [Tiago Monteiro](https://www.linkedin.com/in/tiago-monteiro-/)
